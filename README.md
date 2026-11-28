@@ -156,6 +156,10 @@ A cada execução ele verifica a potência atual de cada usina e decide se deve
 disparar o alerta de início ou de fim do dia (o estado fica em
 `data/state.json`, reiniciado automaticamente à meia-noite local).
 
+## Versão
+
+Versão atual em [`VERSION`](VERSION); histórico em [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Inventário de equipamentos (`config/devices.json`)
 
 Mapeamento levantado em 28/11/2026 (app Solarman + página web de cada logger):
