@@ -1,0 +1,40 @@
+{
+  "_comment": "Inventario dos loggers Wi-Fi e microinversores. IPs atribuidos por DHCP: podem mudar; prefira reserva DHCP por MAC no roteador.",
+  "updated_at": "2026-11-28",
+  "lan": {
+    "subnet": "192.168.1.0/24",
+    "logger_local_protocol": "Solarman V5 (Modbus encapsulado) na porta TCP 8899",
+    "logger_web_ui": "http://<ip>/index_cn.html"
+  },
+  "devices": [
+    {
+      "logger_sn": "4085300176",
+      "ap_ssid": "AP_4085300176",
+      "ip": "192.168.1.166",
+      "mac": "30:EA:E7:FA:3A:AE",
+      "inverter_sn": "2111240135"
+    },
+    {
+      "logger_sn": "4068627988",
+      "ap_ssid": "AP_4068627988",
+      "ip": "192.168.1.196",
+      "mac": "30:EA:E7:FA:5F:04",
+      "inverter_sn": "2111240166"
+    },
+    {
+      "logger_sn": "4083882639",
+      "ap_ssid": "AP_4083882639",
+      "ip": "192.168.1.198",
+      "mac": "30:EA:E7:FA:30:6A",
+      "inverter_sn": "2111240783"
+    },
+    {
+      "logger_sn": "3898565150",
+      "ap_ssid": "AP_3898565150",
+      "ip": "192.168.1.126",
+      "mac": "D0:27:87:43:22:72",
+      "inverter_sn": "24072803F5",
+      "notes": "Logger de serie/fabricante de MAC diferente dos demais; microinversor de lote mais recente (provavel substituicao)."
+    }
+  ]
+}
