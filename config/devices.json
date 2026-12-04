@@ -4,7 +4,8 @@
   "lan": {
     "subnet": "192.168.1.0/24",
     "logger_local_protocol": "Solarman V5 (Modbus encapsulado) na porta TCP 8899",
-    "logger_web_ui": "http://<ip>/index_cn.html"
+    "logger_web_ui": "http://<ip>/index_cn.html",
+    "logger_ap_ip": "10.10.100.254 (conectado ao Wi-Fi AP_<SN>)"
   },
   "devices": [
     {
@@ -36,5 +37,12 @@
       "inverter_sn": "24072803F5",
       "notes": "Logger de serie/fabricante de MAC diferente dos demais; microinversor de lote mais recente (provavel substituicao)."
     }
-  ]
+  ],
+  "_doc": "Detalhes, origem dos dados e hipoteses em docs/equipamentos.md",
+  "observed": {
+    "date": "2026-11-28",
+    "app_status": "Normal (todos On-line, ultima comunicacao 17:58-17:59 UTC-03:00)",
+    "ap_network_mode": "11bgn",
+    "ap_channel": "Auto-select"
+  }
 }

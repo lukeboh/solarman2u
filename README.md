@@ -160,24 +160,25 @@ disparar o alerta de início ou de fim do dia (o estado fica em
 
 Versão atual em [`VERSION`](VERSION); histórico em [`CHANGELOG.md`](CHANGELOG.md).
 
-## Inventário de equipamentos (`config/devices.json`)
+## Inventário de equipamentos
 
-Mapeamento levantado em 28/11/2026 (app Solarman + página web de cada logger):
+4 microinversores, cada um com um logger Wi-Fi Solarman. Inventário completo
+(SN, IP, MAC, rede Wi-Fi de cada logger, hipóteses e acesso local) em
+[`docs/equipamentos.md`](docs/equipamentos.md); versão legível por máquina em
+[`config/devices.json`](config/devices.json).
 
-| Logger SN | Rede Wi-Fi (AP) | IP na LAN | MAC | Microinversor SN |
-|---|---|---|---|---|
-| 4085300176 | AP_4085300176 | 192.168.1.166 | 30:EA:E7:FA:3A:AE | 2111240135 |
-| 4068627988 | AP_4068627988 | 192.168.1.196 | 30:EA:E7:FA:5F:04 | 2111240166 |
-| 4083882639 | AP_4083882639 | 192.168.1.198 | 30:EA:E7:FA:30:6A | 2111240783 |
-| 3898565150 | AP_3898565150 | 192.168.1.126 | D0:27:87:43:22:72 | 24072803F5 |
+| Logger SN | IP na LAN | Microinversor SN |
+|---|---|---|
+| 4085300176 | 192.168.1.166 | 2111240135 |
+| 4068627988 | 192.168.1.196 | 2111240166 |
+| 4083882639 | 192.168.1.198 | 2111240783 |
+| 3898565150 | 192.168.1.126 | 24072803F5 |
 
-- Os IPs vêm do DHCP e podem mudar; o ideal é criar reserva DHCP por MAC no
-  roteador.
-- Cada logger aceita leitura local pelo protocolo Solarman V5 (Modbus
-  encapsulado) na porta TCP 8899, usando o SN do logger — base para um
-  coletor local sem depender da nuvem/captcha.
-- O logger `3898565150` tem MAC de outro fabricante/série e está ligado ao
-  microinversor mais recente (`24072803F5`), provavelmente uma substituição.
+Leitura direta dos loggers pela rede local (Solarman V5, porta TCP 8899): o
+prompt da próxima sessão local está em
+[`docs/prompt-sessao-local.md`](docs/prompt-sessao-local.md). Preparação do
+Windows (política de execução, git, Claude Code): `docs/workflows/preparacao-windows.md`
+no repositório home-env.
 
 ## Configuração (`.env.example`)
 

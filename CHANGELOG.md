@@ -5,6 +5,20 @@ MAJOR.MINOR.PATCH com `VERSION` como fonte única: PATCH a cada commit de
 trabalho, MINOR ao concluir e validar uma entrega, MAJOR em grande evolução ou
 mudança incompatível.
 
+## [0.1.1] - 2026-12-04
+
+- `docs/equipamentos.md`: inventário detalhado dos 4 loggers e 4
+  microinversores (SN, rede Wi-Fi, IP, MAC, par logger ↔ microinversor), de
+  onde veio cada dado, configuração do AP, hipóteses (logger 3898565150 de
+  outra série, microinversor 24072803F5 provavelmente substituído), acesso
+  local (página web, Solarman V5 na porta 8899) e recomendações de segurança.
+- `docs/prompt-sessao-local.md`: prompt para a sessão local que testa os
+  loggers com `pysolarmanv5`, com o caminho `C:\Users\luciano\git\lukeboh`.
+- `config/devices.json`: status observado no app, modo/canal do AP e IP do
+  logger no próprio AP.
+- README: seção de inventário resumida, com links para os novos documentos.
+- Verificação: só documentação; `config/devices.json` validado como JSON.
+
 ## [0.1.0] - 2026-11-28
 
 Adoção do versionamento. O ponto de partida consolida o que já existia:
